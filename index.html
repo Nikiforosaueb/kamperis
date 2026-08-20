@@ -1,0 +1,642 @@
+<!DOCTYPE html>
+<html lang="el">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Villa Kamperis — Στάφυλος, Σκόπελος, Ελλάδα</title>
+  <meta name="description" content="Villa Kamperis — Ιδιωτική βίλα στον Στάφυλο Σκοπέλου με ιδιωτική πισίνα, jacuzzi, τεράστιο κήπο, BBQ και απόλυτη ηρεμία. 700 μ. από την Παραλία Στάφυλου." />
+  <meta property="og:title" content="Villa Kamperis — Stafylos, Skopelos, Greece" />
+  <meta property="og:description" content="A private villa in Stafylos, Skopelos — pool, jacuzzi, lush garden, outdoor dining and total tranquility, just 700 m from Stafylos Beach." />
+  <meta property="og:image" content="images/hero.jpg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- CURSOR -->
+  <div class="c-dot"  id="c-dot"  aria-hidden="true"></div>
+  <div class="c-ring" id="c-ring" aria-hidden="true"></div>
+
+  <!-- NOISE (hidden) -->
+  <div class="noise" aria-hidden="true"></div>
+
+  <!-- ══ PRELOADER ══════════════════════════════════════════════════ -->
+  <div class="preloader" id="preloader">
+    <div class="pre-panel pre-left"  id="pre-left"></div>
+    <div class="pre-panel pre-right" id="pre-right"></div>
+    <div class="pre-content" id="pre-content">
+      <p class="pre-sub">Στάφυλος, Σκόπελος · Ελλάδα</p>
+      <h1 class="pre-title" id="pre-title">Villa Kamperis</h1>
+      <div class="pre-bar-wrap"><div class="pre-bar" id="pre-bar"></div></div>
+    </div>
+  </div>
+
+  <!-- ══ NAVBAR ═════════════════════════════════════════════════════ -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-inner">
+      <a href="#home" class="nav-logo">Villa Kamperis</a>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#about"   data-gr="Σχετικά"      data-en="About"     data-fr="À Propos">Σχετικά</a></li>
+        <li><a href="#gallery" data-gr="Φωτογραφίες"  data-en="Gallery"   data-fr="Galerie">Φωτογραφίες</a></li>
+        <li><a href="#spaces"  data-gr="Η Βίλα"       data-en="The Villa" data-fr="La Villa">Η Βίλα</a></li>
+        <li><a href="#island"  data-gr="Σκόπελος"     data-en="Skopelos"  data-fr="Skopelos">Σκόπελος</a></li>
+        <li><a href="#contact" data-gr="Επικοινωνία"  data-en="Contact"   data-fr="Contact">Επικοινωνία</a></li>
+      </ul>
+      <div class="nav-right">
+        <div class="lang-switcher" id="lang-switcher" aria-label="Language selector">
+          <button class="lang-opt active" id="l-gr" data-lang="gr" aria-label="Ελληνικά">ΕΛ</button>
+          <span class="lang-sep">|</span>
+          <button class="lang-opt" id="l-en" data-lang="en" aria-label="English">EN</button>
+          <span class="lang-sep">|</span>
+          <button class="lang-opt" id="l-fr" data-lang="fr" aria-label="Français">FR</button>
+        </div>
+        <button class="burger" id="burger" aria-label="Menu">
+          <span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ══ HERO ══════════════════════════════════════════════════════ -->
+  <section id="home" class="hero">
+
+    <!-- Slideshow -->
+    <div class="hero-slides" id="heroSlides">
+      <div class="hero-slide active" style="background-image:url('images/hero.jpg')"></div>
+      <div class="hero-slide"        style="background-image:url('images/about.jpg')"></div>
+      <div class="hero-slide"        style="background-image:url('images/gallery4.jpg')"></div>
+    </div>
+    <div class="hero-overlay"></div>
+
+    <!-- SVG Line Art — pool-reflection arcs, bottom-right corner -->
+    <svg class="lineart hero-lineart" viewBox="0 0 700 550" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+      <path d="M700 550 Q 430 290  90  0" stroke="white" stroke-width="1.5"/>
+      <path d="M700 470 Q 455 248 180  0" stroke="white" stroke-width="1.2"/>
+      <path d="M700 390 Q 480 210 265  0" stroke="white" stroke-width="1.0"/>
+      <path d="M700 310 Q 510 172 352  0" stroke="white" stroke-width="0.8"/>
+      <path d="M700 230 Q 540 138 438  0" stroke="white" stroke-width="0.6"/>
+      <path d="M700 150 Q 568 105 524  0" stroke="white" stroke-width="0.45"/>
+    </svg>
+
+    <!-- Content -->
+    <div class="hero-content">
+      <span class="hero-line-accent"></span>
+      <p class="hero-place" data-gr="ΣΤΑΦΥΛΟΣ · ΣΚΟΠΕΛΟΣ · ΕΛΛΑΔΑ" data-en="STAFYLOS · SKOPELOS · GREECE" data-fr="STAFYLOS · SKOPELOS · GRÈCE">ΣΤΑΦΥΛΟΣ · ΣΚΟΠΕΛΟΣ · ΕΛΛΑΔΑ</p>
+      <h1 class="hero-title">
+        <span class="ht-line">
+          <span class="ht-inner" data-gr="Το δικό σας καλοκαίρι." data-en="Your summer." data-fr="Votre été.">Το δικό σας καλοκαίρι.</span>
+        </span>
+        <span class="ht-line">
+          <span class="ht-inner" data-gr="Η Σκόπελος, δική σας." data-en="Your Skopelos." data-fr="Votre Skopelos.">Η Σκόπελος, δική σας.</span>
+        </span>
+      </h1>
+      <a href="#about" class="hero-cta magnetic">
+        <span class="gr-text">Ανακαλύψτε τη Βίλα</span>
+        <span class="en-text" style="display:none">Discover the Villa</span>
+        <span class="fr-text" style="display:none">Découvrir la Villa</span>
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="M12 5l7 7-7 7"/></svg>
+      </a>
+    </div>
+
+    <!-- Scroll indicator -->
+    <div class="hero-scroll">
+      <span class="hs-line"></span>
+      <span class="hs-label" data-gr="Κύλισμα" data-en="Scroll" data-fr="Défiler">Κύλισμα</span>
+    </div>
+
+    <!-- Slide dots -->
+    <div class="hero-dots" id="heroDots">
+      <button class="hd active" data-slide="0" aria-label="Slide 1"></button>
+      <button class="hd"        data-slide="1" aria-label="Slide 2"></button>
+      <button class="hd"        data-slide="2" aria-label="Slide 3"></button>
+    </div>
+
+  </section>
+
+  <!-- ══ FACTS STRIP ════════════════════════════════════════════════ -->
+  <div class="facts-strip" id="stats-bar">
+    <div class="fact">
+      <div class="fact-row">
+        <span class="fact-num stat-n" data-target="4">4</span>
+      </div>
+      <span class="fact-label gr-text">Υπνοδωμάτια</span>
+      <span class="fact-label en-text" style="display:none">Bedrooms</span>
+      <span class="fact-label fr-text" style="display:none">Chambres</span>
+    </div>
+    <div class="fact-div"></div>
+    <div class="fact">
+      <div class="fact-row">
+        <span class="fact-num stat-n" data-target="3">3</span>
+      </div>
+      <span class="fact-label gr-text">Μπάνια</span>
+      <span class="fact-label en-text" style="display:none">Bathrooms</span>
+      <span class="fact-label fr-text" style="display:none">Salles de bain</span>
+    </div>
+    <div class="fact-div"></div>
+    <div class="fact">
+      <div class="fact-row">
+        <span class="fact-num stat-n" data-target="2000">2000</span><span class="fact-sfx">&thinsp;m²</span>
+      </div>
+      <span class="fact-label gr-text">Ιδιωτική Έκταση</span>
+      <span class="fact-label en-text" style="display:none">Private Grounds</span>
+      <span class="fact-label fr-text" style="display:none">Propriété Privée</span>
+    </div>
+    <div class="fact-div"></div>
+    <div class="fact">
+      <div class="fact-row">
+        <span class="fact-num stat-n" data-target="700">700</span><span class="fact-sfx">&thinsp;m</span>
+      </div>
+      <span class="fact-label gr-text">από την Παραλία Στάφυλου</span>
+      <span class="fact-label en-text" style="display:none">from Stafylos Beach</span>
+      <span class="fact-label fr-text" style="display:none">de la Plage de Stafylos</span>
+    </div>
+  </div>
+
+  <!-- ══ ABOUT ══════════════════════════════════════════════════════ -->
+  <section id="about" class="about">
+
+    <!-- SVG Line Art — flowing wave curves, top-right -->
+    <svg class="lineart about-lineart" viewBox="0 0 650 520" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+      <path d="M0  60 C 130  22, 260  98, 390  60 S 580  22, 720  60" stroke="#0B3558" stroke-width="1.1"/>
+      <path d="M0 130 C 130  92, 260 168, 390 130 S 580  92, 720 130" stroke="#0B3558" stroke-width="1.0"/>
+      <path d="M0 200 C 130 162, 260 238, 390 200 S 580 162, 720 200" stroke="#0B3558" stroke-width="0.9"/>
+      <path d="M0 270 C 130 232, 260 308, 390 270 S 580 232, 720 270" stroke="#0B3558" stroke-width="0.8"/>
+      <path d="M0 340 C 130 302, 260 378, 390 340 S 580 302, 720 340" stroke="#0B3558" stroke-width="0.7"/>
+      <path d="M0 410 C 130 372, 260 448, 390 410 S 580 372, 720 410" stroke="#0B3558" stroke-width="0.55"/>
+    </svg>
+
+    <div class="wrap about-wrap">
+      <div class="about-grid">
+
+        <!-- Left column: headline + copy + features -->
+        <div class="about-col-left">
+          <p class="eyebrow reveal-up">
+            01 —&nbsp;
+            <span class="gr-text">Η ΒΙΛΑ</span>
+            <span class="en-text" style="display:none">THE VILLA</span>
+            <span class="fr-text" style="display:none">LA VILLA</span>
+          </p>
+          <h2 class="about-title reveal-up">
+            <span class="gr-text">Ένα ιδιωτικό καταφύγιο<br>κάτω από τον ελληνικό ήλιο.</span>
+            <span class="en-text" style="display:none">A private retreat<br>under the Greek sun.</span>
+            <span class="fr-text" style="display:none">Un refuge privé<br>sous le soleil grec.</span>
+          </h2>
+          <p class="about-body-text reveal-up gr-text">Η Villa Kamperis είναι μια ιδιωτική βίλα στον Στάφυλο της Σκοπέλου, μέσα σε αποκλειστικό, περιφραγμένο οικόπεδο περίπου 2.000 τ.μ. Περιτριγυρισμένη από πλούσια βλάστηση και έναν μεγάλο κήπο, βρίσκεται μόλις 700 μ. από την Παραλία Στάφυλου και περίπου 3 χλμ. από τη Χώρα της Σκοπέλου.</p>
+          <p class="about-body-text reveal-up en-text" style="display:none">Villa Kamperis is a private villa in Stafylos, Skopelos, set within an exclusive fenced property of approximately 2,000 m². Surrounded by lush vegetation and a large garden, it is just 700 m from Stafylos Beach and approximately 3 km from Skopelos Town.</p>
+          <p class="about-body-text reveal-up fr-text" style="display:none">Villa Kamperis est une villa privée à Stafylos, Skopelos, nichée dans une propriété clôturée d'environ 2 000 m². Entourée d'une végétation luxuriante et d'un grand jardin, elle se trouve à seulement 700 m de la Plage de Stafylos et à environ 3 km du bourg de Skopelos.</p>
+
+          <ul class="feat-list reveal-up">
+            <li>
+              <span class="gr-text">Ιδιωτική Πισίνα &amp; Jacuzzi</span>
+              <span class="en-text" style="display:none">Private Pool &amp; Jacuzzi</span>
+              <span class="fr-text" style="display:none">Piscine Privée &amp; Jacuzzi</span>
+            </li>
+            <li>
+              <span class="gr-text">Μεγάλος Κήπος</span>
+              <span class="en-text" style="display:none">Large Garden</span>
+              <span class="fr-text" style="display:none">Grand Jardin</span>
+            </li>
+            <li>
+              <span class="gr-text">BBQ</span>
+              <span class="en-text" style="display:none">BBQ</span>
+              <span class="fr-text" style="display:none">Barbecue</span>
+            </li>
+            <li>
+              <span class="gr-text">Στεγασμένη Βεράντα</span>
+              <span class="en-text" style="display:none">Covered Terrace</span>
+              <span class="fr-text" style="display:none">Terrasse Couverte</span>
+            </li>
+            <li>
+              <span class="gr-text">Πλήρης Ιδιωτικότητα</span>
+              <span class="en-text" style="display:none">Complete Privacy</span>
+              <span class="fr-text" style="display:none">Intimité Totale</span>
+            </li>
+            <li>
+              <span class="gr-text">Ιδιωτικό Parking</span>
+              <span class="en-text" style="display:none">Private Parking</span>
+              <span class="fr-text" style="display:none">Parking Privé</span>
+            </li>
+          </ul>
+        </div>
+
+        <!-- Right column: image -->
+        <div class="about-col-right">
+          <div class="about-img-wrap img-reveal">
+            <img src="images/about.jpg" alt="Villa Kamperis — Κήπος και εξωτερικό" loading="lazy" />
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ══ MARQUEE ════════════════════════════════════════════════════ -->
+  <div class="marquee-band" aria-hidden="true">
+    <div class="marquee-track">
+      <span>Villa Kamperis</span><span class="m-dot">·</span>
+      <span>Στάφυλος</span><span class="m-dot">·</span>
+      <span>Σκόπελος</span><span class="m-dot">·</span>
+      <span>Ιδιωτική Πισίνα</span><span class="m-dot">·</span>
+      <span>Jacuzzi</span><span class="m-dot">·</span>
+      <span>Μεγάλος Κήπος</span><span class="m-dot">·</span>
+      <span>BBQ</span><span class="m-dot">·</span>
+      <span>700 m από την Παραλία</span><span class="m-dot">·</span>
+      <span>2.000 m² Ιδιωτικός Χώρος</span><span class="m-dot">·</span>
+      <span>Greece</span><span class="m-dot">·</span>
+      <!-- duplicate for seamless scroll -->
+      <span>Villa Kamperis</span><span class="m-dot">·</span>
+      <span>Στάφυλος</span><span class="m-dot">·</span>
+      <span>Σκόπελος</span><span class="m-dot">·</span>
+      <span>Ιδιωτική Πισίνα</span><span class="m-dot">·</span>
+      <span>Jacuzzi</span><span class="m-dot">·</span>
+      <span>Μεγάλος Κήπος</span><span class="m-dot">·</span>
+      <span>BBQ</span><span class="m-dot">·</span>
+      <span>700 m από την Παραλία</span><span class="m-dot">·</span>
+      <span>2.000 m² Ιδιωτικός Χώρος</span><span class="m-dot">·</span>
+      <span>Greece</span><span class="m-dot">·</span>
+    </div>
+  </div>
+
+  <!-- ══ GALLERY ════════════════════════════════════════════════════ -->
+  <section id="gallery" class="gallery-section">
+    <div class="wrap">
+      <div class="gallery-header">
+        <div>
+          <p class="eyebrow reveal-up">
+            02 —&nbsp;
+            <span class="gr-text">ΦΩΤΟΓΡΑΦΙΕΣ</span>
+            <span class="en-text" style="display:none">GALLERY</span>
+            <span class="fr-text" style="display:none">GALERIE</span>
+          </p>
+          <h2 class="sec-title reveal-up">
+            <span class="gr-text">Μέσα από τον Φακό</span>
+            <span class="en-text" style="display:none">Through the Lens</span>
+            <span class="fr-text" style="display:none">À travers l'Objectif</span>
+          </h2>
+        </div>
+        <p class="gallery-sub reveal-up">
+          <span class="gr-text">Σύρετε για εξερεύνηση</span>
+          <span class="en-text" style="display:none">Drag to explore</span>
+          <span class="fr-text" style="display:none">Glisser pour explorer</span>
+        </p>
+      </div>
+    </div>
+
+    <!-- Horizontal drag strip -->
+    <div class="gal-drag-wrap" id="galWrap">
+      <div class="gal-track" id="galTrack">
+        <div class="gal-item" data-idx="0"><img src="images/hero.jpg"     alt="Εξωτερική Όψη"          loading="lazy" /><div class="gi-label"><span class="gr-text">Εξωτερική Όψη</span><span class="en-text" style="display:none">Exterior View</span><span class="fr-text" style="display:none">Vue Extérieure</span></div></div>
+        <div class="gal-item" data-idx="1"><img src="images/about.jpg"    alt="Κήπος &amp; Βίλα"       loading="lazy" /><div class="gi-label"><span class="gr-text">Κήπος &amp; Βίλα</span><span class="en-text" style="display:none">Garden &amp; Villa</span><span class="fr-text" style="display:none">Jardin &amp; Villa</span></div></div>
+        <div class="gal-item" data-idx="2"><img src="images/gallery3.jpg" alt="Πισίνα"                  loading="lazy" /><div class="gi-label"><span class="gr-text">Πισίνα</span><span class="en-text" style="display:none">Pool</span><span class="fr-text" style="display:none">Piscine</span></div></div>
+        <div class="gal-item" data-idx="3"><img src="images/gallery4.jpg" alt="Πισίνα το Δειλινό"      loading="lazy" /><div class="gi-label"><span class="gr-text">Πισίνα το Δειλινό</span><span class="en-text" style="display:none">Pool at Dusk</span><span class="fr-text" style="display:none">Piscine au Crépuscule</span></div></div>
+        <div class="gal-item" data-idx="4"><img src="images/gallery2.jpg" alt="Υπαίθρια Τραπεζαρία"   loading="lazy" /><div class="gi-label"><span class="gr-text">Υπαίθρια Τραπεζαρία</span><span class="en-text" style="display:none">Outdoor Dining</span><span class="fr-text" style="display:none">Repas en Plein Air</span></div></div>
+        <div class="gal-item" data-idx="5"><img src="images/gallery1.jpg" alt="Στεγασμένη Βεράντα"     loading="lazy" /><div class="gi-label"><span class="gr-text">Στεγασμένη Βεράντα</span><span class="en-text" style="display:none">Covered Terrace</span><span class="fr-text" style="display:none">Terrasse Couverte</span></div></div>
+        <div class="gal-item" data-idx="6"><img src="images/gallery6.jpg" alt="BBQ &amp; Κήπος"        loading="lazy" /><div class="gi-label"><span class="gr-text">BBQ &amp; Κήπος</span><span class="en-text" style="display:none">BBQ &amp; Garden</span><span class="fr-text" style="display:none">Barbecue &amp; Jardin</span></div></div>
+        <div class="gal-item" data-idx="7"><img src="images/gallery5.jpg" alt="Εσωτερικό"              loading="lazy" /><div class="gi-label"><span class="gr-text">Εσωτερικό</span><span class="en-text" style="display:none">Interior</span><span class="fr-text" style="display:none">Intérieur</span></div></div>
+        <div class="gal-item" data-idx="8"><img src="images/gallery7.jpg" alt="Μπάνιο"                 loading="lazy" /><div class="gi-label"><span class="gr-text">Μπάνιο</span><span class="en-text" style="display:none">Bathroom</span><span class="fr-text" style="display:none">Salle de bain</span></div></div>
+        <div class="gal-item" data-idx="9"><img src="images/103.jpg"      alt="Πισίνα &amp; Jacuzzi"   loading="lazy" /><div class="gi-label"><span class="gr-text">Πισίνα &amp; Jacuzzi</span><span class="en-text" style="display:none">Pool &amp; Jacuzzi</span><span class="fr-text" style="display:none">Piscine &amp; Jacuzzi</span></div></div>
+        <div class="gal-item" data-idx="10"><img src="images/101.jpg"     alt="Βίλα μέσα από τον κήπο" loading="lazy" /><div class="gi-label"><span class="gr-text">Βίλα μέσα από τον κήπο</span><span class="en-text" style="display:none">Villa through the Garden</span><span class="fr-text" style="display:none">La Villa dans le Jardin</span></div></div>
+        <div class="gal-item" data-idx="11"><img src="images/116.jpg"     alt="Βραδινή Ατμόσφαιρα"    loading="lazy" /><div class="gi-label"><span class="gr-text">Βραδινή Ατμόσφαιρα</span><span class="en-text" style="display:none">Evening Atmosphere</span><span class="fr-text" style="display:none">Ambiance du Soir</span></div></div>
+      </div>
+    </div>
+    <div class="gal-hint">
+      <span class="gal-hint-line"></span>
+      <span class="gr-text">Σύρετε για εξερεύνηση</span>
+      <span class="en-text" style="display:none">Drag to explore</span>
+      <span class="fr-text" style="display:none">Glisser pour explorer</span>
+      <span class="gal-hint-line"></span>
+    </div>
+  </section>
+
+  <!-- LIGHTBOX -->
+  <div class="lightbox" id="lightbox">
+    <button class="lb-close" id="lb-close">✕</button>
+    <button class="lb-arr lb-prev" id="lb-prev">&#8592;</button>
+    <button class="lb-arr lb-next" id="lb-next">&#8594;</button>
+    <div class="lb-wrap"><img src="" alt="" id="lb-img" /></div>
+  </div>
+
+  <!-- ══ SPACES — EDITORIAL IMAGE GRID ═════════════════════════════ -->
+  <section id="spaces" class="spaces-section">
+    <div class="wrap">
+      <div class="spaces-header reveal-up">
+        <p class="eyebrow">
+          03 —&nbsp;
+          <span class="gr-text">Η ΒΙΛΑ</span>
+          <span class="en-text" style="display:none">THE VILLA</span>
+          <span class="fr-text" style="display:none">LA VILLA</span>
+        </p>
+        <h2 class="sec-title">
+          <span class="gr-text">Κάθε Γωνιά,<br>μια Ανάμνηση</span>
+          <span class="en-text" style="display:none">Every Corner,<br>a Memory</span>
+          <span class="fr-text" style="display:none">Chaque Recoin,<br>un Souvenir</span>
+        </h2>
+      </div>
+
+      <!-- Image grid: large left + 2 stacked right -->
+      <div class="spaces-grid reveal-up">
+
+        <!-- Large: Pool & Outdoors -->
+        <div class="sg-main">
+          <img src="images/103.jpg" alt="Ιδιωτική Πισίνα" loading="lazy" />
+          <div class="sg-overlay">
+            <span class="sg-num">01</span>
+            <h3 class="sg-label gr-text">Πισίνα &amp; Εξωτερικοί Χώροι</h3>
+            <h3 class="sg-label en-text" style="display:none">Pool &amp; Outdoor Spaces</h3>
+            <h3 class="sg-label fr-text" style="display:none">Piscine &amp; Espaces Extérieurs</h3>
+          </div>
+        </div>
+
+        <!-- Right: 2 stacked -->
+        <div class="sg-side">
+          <div class="sg-side-item">
+            <img src="images/gallery2.jpg" alt="Υπαίθρια Τραπεζαρία" loading="lazy" />
+            <div class="sg-overlay">
+              <span class="sg-num">02</span>
+              <h3 class="sg-label gr-text">Υπαίθρια Τραπεζαρία &amp; BBQ</h3>
+              <h3 class="sg-label en-text" style="display:none">Outdoor Dining &amp; BBQ</h3>
+              <h3 class="sg-label fr-text" style="display:none">Repas &amp; Barbecue</h3>
+            </div>
+          </div>
+          <div class="sg-side-item">
+            <img src="images/gallery5.jpg" alt="Εσωτερικοί Χώροι" loading="lazy" />
+            <div class="sg-overlay">
+              <span class="sg-num">03</span>
+              <h3 class="sg-label gr-text">Εσωτερικοί Χώροι</h3>
+              <h3 class="sg-label en-text" style="display:none">Interior Living</h3>
+              <h3 class="sg-label fr-text" style="display:none">Espaces Intérieurs</h3>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Description row -->
+      <div class="spaces-desc">
+        <div class="sd-item reveal-up">
+          <span class="sd-num">01</span>
+          <h3 class="sd-title gr-text">Πισίνα &amp; Εξωτερικοί Χώροι</h3>
+          <h3 class="sd-title en-text" style="display:none">Pool &amp; Outdoor Spaces</h3>
+          <h3 class="sd-title fr-text" style="display:none">Piscine &amp; Extérieurs</h3>
+          <p class="sd-body gr-text">Ιδιωτική πισίνα με jacuzzi και ξαπλώστρες, μεγάλη στεγασμένη βεράντα με καθιστικό και απόλυτη ιδιωτικότητα μέσα στη φύση.</p>
+          <p class="sd-body en-text" style="display:none">Private pool with jacuzzi and sun loungers, large covered terrace with lounge seating — complete privacy surrounded by nature.</p>
+          <p class="sd-body fr-text" style="display:none">Piscine privée avec jacuzzi, chaises longues, grande terrasse couverte et intimité totale au cœur de la nature.</p>
+        </div>
+        <div class="sd-item reveal-up">
+          <span class="sd-num">02</span>
+          <h3 class="sd-title gr-text">Υπαίθρια Τραπεζαρία &amp; BBQ</h3>
+          <h3 class="sd-title en-text" style="display:none">Outdoor Dining &amp; BBQ</h3>
+          <h3 class="sd-title fr-text" style="display:none">Repas &amp; Barbecue</h3>
+          <p class="sd-body gr-text">Γεύματα κάτω από τα αστέρια στον κήπο της βίλας, με ανοιχτό BBQ και την ησυχία της ελληνικής υπαίθρου γύρω σας.</p>
+          <p class="sd-body en-text" style="display:none">Dinners under the stars in the villa's garden, with an open BBQ and the serenity of the Greek countryside all around you.</p>
+          <p class="sd-body fr-text" style="display:none">Dîners sous les étoiles dans le jardin, avec barbecue et la sérénité de la campagne grecque tout autour.</p>
+        </div>
+        <div class="sd-item reveal-up">
+          <span class="sd-num">03</span>
+          <h3 class="sd-title gr-text">Εσωτερικοί Χώροι</h3>
+          <h3 class="sd-title en-text" style="display:none">Interior Living</h3>
+          <h3 class="sd-title fr-text" style="display:none">Espaces Intérieurs</h3>
+          <p class="sd-body gr-text">4 υπνοδωμάτια και 3 μπάνια σε τρία επίπεδα. Σαλόνι με μεγάλες γυάλινες πόρτες που ανοίγουν απευθείας στον κήπο.</p>
+          <p class="sd-body en-text" style="display:none">4 bedrooms and 3 bathrooms across three levels. A living room with large glass doors opening directly to the garden.</p>
+          <p class="sd-body fr-text" style="display:none">4 chambres et 3 salles de bain sur trois niveaux. Salon avec grandes portes vitrées donnant directement sur le jardin.</p>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ══ PHOTO MOSAIC ═══════════════════════════════════════════════ -->
+  <section class="mosaic-section">
+    <div class="mosaic-grid">
+      <div class="mosaic-item tall" style="background-image:url('images/110.jpg')"      data-lb-idx="0"></div>
+      <div class="mosaic-item"      style="background-image:url('images/gallery1.jpg')" data-lb-idx="1"></div>
+      <div class="mosaic-item"      style="background-image:url('images/gallery6.jpg')" data-lb-idx="2"></div>
+      <div class="mosaic-item wide" style="background-image:url('images/104.jpg')"      data-lb-idx="3"></div>
+      <div class="mosaic-item"      style="background-image:url('images/107.jpg')"      data-lb-idx="4"></div>
+      <div class="mosaic-item"      style="background-image:url('images/gallery7.jpg')" data-lb-idx="5"></div>
+      <div class="mosaic-item tall" style="background-image:url('images/111.jpg')"      data-lb-idx="6"></div>
+      <div class="mosaic-item"      style="background-image:url('images/115.jpg')"      data-lb-idx="7"></div>
+    </div>
+    <div class="mosaic-label">
+      <p class="eyebrow reveal-up">
+        <span class="gr-text">Ακόμη Περισσότερα</span>
+        <span class="en-text" style="display:none">More to Discover</span>
+        <span class="fr-text" style="display:none">Encore Plus</span>
+      </p>
+      <a href="#gallery" class="btn-outline gr-text">Δείτε όλες τις φωτογραφίες</a>
+      <a href="#gallery" class="btn-outline en-text" style="display:none">View all photos</a>
+      <a href="#gallery" class="btn-outline fr-text" style="display:none">Voir toutes les photos</a>
+    </div>
+  </section>
+
+  <!-- ══ ISLAND / SKOPELOS ══════════════════════════════════════════ -->
+  <section id="island" class="island-section">
+    <div class="island-parallax" id="islandPar"></div>
+    <div class="island-overlay"></div>
+    <div class="island-content">
+      <p class="eyebrow light reveal-up">
+        04 —&nbsp;
+        <span class="gr-text">ΣΚΟΠΕΛΟΣ</span>
+        <span class="en-text" style="display:none">SKOPELOS</span>
+        <span class="fr-text" style="display:none">SKOPELOS</span>
+      </p>
+      <h2 class="sec-title light reveal-up">
+        <span class="gr-text">Σκόπελος.<br>Η Ελλάδα, πιο πράσινη.</span>
+        <span class="en-text" style="display:none">Skopelos.<br>Greece, with a greener side.</span>
+        <span class="fr-text" style="display:none">Skopelos.<br>La Grèce, plus verte.</span>
+      </h2>
+      <p class="island-location reveal-up">
+        <span class="gr-text">3 χλμ. από τη Χώρα Σκοπέλου &nbsp;·&nbsp; 700 μ. από την Παραλία Στάφυλου</span>
+        <span class="en-text" style="display:none">3 km from Skopelos Town &nbsp;·&nbsp; 700 m from Stafylos Beach</span>
+        <span class="fr-text" style="display:none">3 km du bourg de Skopelos &nbsp;·&nbsp; 700 m de la Plage de Stafylos</span>
+      </p>
+      <p class="island-quote reveal-up gr-text">Γνωστή παγκοσμίως από το Mamma Mia, η Σκόπελος είναι ένα από τα πιο καταπράσινα νησιά της Ελλάδας — κρυστάλλινες παραλίες, αρωματικά πευκοδάση, βυζαντινά μοναστήρια και ένας αυθεντικός χαρακτήρας που έχει μείνει αναλλοίωτος.</p>
+      <p class="island-quote reveal-up en-text" style="display:none">World-famous from Mamma Mia, Skopelos is one of Greece's greenest islands — crystal-clear beaches, fragrant pine forests, Byzantine monasteries and an authentic character unchanged by time.</p>
+      <p class="island-quote reveal-up fr-text" style="display:none">Mondialement connue grâce à Mamma Mia, Skopelos est l'une des îles les plus verdoyantes de Grèce — plages cristallines, forêts de pins, monastères byzantins et un caractère authentique préservé.</p>
+      <div class="island-pills reveal-up">
+        <span class="pill"><span class="gr-text">Παραλία Στάφυλου</span><span class="en-text" style="display:none">Stafylos Beach</span><span class="fr-text" style="display:none">Plage de Stafylos</span></span>
+        <span class="pill"><span class="gr-text">Χώρα Σκοπέλου</span><span class="en-text" style="display:none">Skopelos Town</span><span class="fr-text" style="display:none">Bourg de Skopelos</span></span>
+        <span class="pill"><span class="gr-text">Αγνώντας &amp; Πανόρμος</span><span class="en-text" style="display:none">Agnontas &amp; Panormos</span><span class="fr-text" style="display:none">Agnontas &amp; Panormos</span></span>
+        <span class="pill"><span class="gr-text">Μηλιά</span><span class="en-text" style="display:none">Milia Beach</span><span class="fr-text" style="display:none">Plage de Milia</span></span>
+        <span class="pill"><span class="gr-text">Μοναστήρια Σκοπέλου</span><span class="en-text" style="display:none">Monasteries</span><span class="fr-text" style="display:none">Monastères</span></span>
+        <span class="pill"><span class="gr-text">Γλώσσα &amp; Βόρειοι Σποράδες</span><span class="en-text" style="display:none">Glossa &amp; Northern Sporades</span><span class="fr-text" style="display:none">Glossa &amp; Sporades du Nord</span></span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══ CONTACT ═══════════════════════════════════════════════════ -->
+  <section id="contact" class="contact-section">
+
+    <!-- SVG Line Art — radiating arcs from left -->
+    <svg class="lineart contact-lineart" viewBox="0 0 500 700" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+      <path d="M -80 350 Q  95  88, 350  30" stroke="#0B3558" stroke-width="1.1"/>
+      <path d="M -80 350 Q 115 145, 440  90" stroke="#0B3558" stroke-width="1.0"/>
+      <path d="M -80 350 Q 148 218, 510 200" stroke="#0B3558" stroke-width="0.9"/>
+      <path d="M -80 350 Q 155 295, 510 310" stroke="#0B3558" stroke-width="0.9"/>
+      <path d="M -80 350 Q 148 420, 510 470" stroke="#0B3558" stroke-width="1.0"/>
+      <path d="M -80 350 Q 120 505, 440 590" stroke="#0B3558" stroke-width="1.1"/>
+      <path d="M -80 350 Q  98 580, 330 690" stroke="#0B3558" stroke-width="0.75"/>
+    </svg>
+
+    <div class="contact-inner">
+      <div class="contact-grid">
+
+        <!-- Left: contact info -->
+        <div class="contact-left reveal-up">
+          <p class="eyebrow">
+            05 —&nbsp;
+            <span class="gr-text">ΕΠΙΚΟΙΝΩΝΙΑ</span>
+            <span class="en-text" style="display:none">CONTACT</span>
+            <span class="fr-text" style="display:none">CONTACT</span>
+          </p>
+          <h2 class="sec-title">
+            <span class="gr-text">Η Απόδρασή σας<br>Περιμένει.</span>
+            <span class="en-text" style="display:none">Your Escape<br>Awaits.</span>
+            <span class="fr-text" style="display:none">Votre Évasion<br>Vous Attend.</span>
+          </h2>
+          <p class="contact-quote">
+            <span class="gr-text">«Μερικά μέρη στον κόσμο παραμένουν στην ψυχή για πάντα.»</span>
+            <span class="en-text" style="display:none">«Some places in the world remain in the soul forever.»</span>
+            <span class="fr-text" style="display:none">«Certains endroits dans le monde restent pour toujours dans l'âme.»</span>
+          </p>
+          <div class="contact-details">
+            <div class="cd-row">
+              <span class="cd-icon">✉</span>
+              <a href="mailto:villakamperis@gmail.com">villakamperis@gmail.com</a>
+            </div>
+            <div class="cd-row">
+              <span class="cd-icon">📱</span>
+              <div class="cd-phones">
+                <a href="tel:+306949987013">+30 694 99 87 013</a>
+                <a href="tel:+306998059183">+30 699 80 59 183</a>
+              </div>
+            </div>
+            <div class="cd-row">
+              <span class="cd-icon">✆</span>
+              <a href="tel:+302102931176">+30 210 29 31 176</a>
+            </div>
+            <div class="cd-row">
+              <span class="cd-icon">◎</span>
+              <span>
+                <span class="gr-text">Στάφυλος, Σκόπελος, 370 03, Ελλάδα</span>
+                <span class="en-text" style="display:none">Stafylos, Skopelos, 370 03, Greece</span>
+                <span class="fr-text" style="display:none">Stafylos, Skopelos, 370 03, Grèce</span>
+              </span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right: booking form -->
+        <div class="contact-right reveal-up">
+          <div class="booking-form-wrap">
+            <p class="form-title gr-text">Αίτημα Κράτησης</p>
+            <p class="form-title en-text" style="display:none">Booking Request</p>
+            <p class="form-title fr-text" style="display:none">Demande de Réservation</p>
+            <form class="booking-form" id="bookingForm" novalidate>
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="f-name">
+                    <span class="gr-text">Ονοματεπώνυμο *</span>
+                    <span class="en-text" style="display:none">Full Name *</span>
+                    <span class="fr-text" style="display:none">Nom complet *</span>
+                  </label>
+                  <input type="text" id="f-name" name="name" required autocomplete="name" />
+                </div>
+                <div class="form-group">
+                  <label for="f-email">Email *</label>
+                  <input type="email" id="f-email" name="email" required autocomplete="email" />
+                </div>
+              </div>
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="f-phone">
+                    <span class="gr-text">Τηλέφωνο</span>
+                    <span class="en-text" style="display:none">Phone</span>
+                    <span class="fr-text" style="display:none">Téléphone</span>
+                  </label>
+                  <input type="tel" id="f-phone" name="phone" autocomplete="tel" />
+                </div>
+                <div class="form-group">
+                  <label for="f-guests">
+                    <span class="gr-text">Αριθμός Ατόμων</span>
+                    <span class="en-text" style="display:none">Number of Guests</span>
+                    <span class="fr-text" style="display:none">Nombre de Personnes</span>
+                  </label>
+                  <input type="number" id="f-guests" name="guests" min="1" max="30" />
+                </div>
+              </div>
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="f-checkin">
+                    <span class="gr-text">Άφιξη</span>
+                    <span class="en-text" style="display:none">Check-in</span>
+                    <span class="fr-text" style="display:none">Arrivée</span>
+                  </label>
+                  <input type="date" id="f-checkin" name="checkin" />
+                </div>
+                <div class="form-group">
+                  <label for="f-checkout">
+                    <span class="gr-text">Αναχώρηση</span>
+                    <span class="en-text" style="display:none">Check-out</span>
+                    <span class="fr-text" style="display:none">Départ</span>
+                  </label>
+                  <input type="date" id="f-checkout" name="checkout" />
+                </div>
+              </div>
+              <div class="form-group">
+                <label for="f-msg">
+                  <span class="gr-text">Μήνυμα</span>
+                  <span class="en-text" style="display:none">Message</span>
+                  <span class="fr-text" style="display:none">Message</span>
+                </label>
+                <textarea id="f-msg" name="message" rows="4"></textarea>
+              </div>
+              <button type="submit" class="form-submit magnetic">
+                <span>
+                  <span class="gr-text">Αποστολή Αιτήματος</span>
+                  <span class="en-text" style="display:none">Send Request</span>
+                  <span class="fr-text" style="display:none">Envoyer la Demande</span>
+                </span>
+                <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="M12 5l7 7-7 7"/></svg>
+              </button>
+              <p class="form-note gr-text">* Υποχρεωτικά πεδία. Θα επικοινωνήσουμε μαζί σας σύντομα.</p>
+              <p class="form-note en-text" style="display:none">* Required fields. We will get back to you as soon as possible.</p>
+              <p class="form-note fr-text" style="display:none">* Champs obligatoires. Nous vous répondrons dans les meilleurs délais.</p>
+            </form>
+            <div class="form-success" id="formSuccess">
+              <span class="gr-text">Ευχαριστούμε! Θα επικοινωνήσουμε μαζί σας σύντομα.</span>
+              <span class="en-text" style="display:none">Thank you! We will be in touch shortly.</span>
+              <span class="fr-text" style="display:none">Merci ! Nous vous contacterons très prochainement.</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ══ FOOTER ════════════════════════════════════════════════════ -->
+  <footer class="footer">
+    <div class="footer-inner">
+      <div>
+        <span class="footer-logo">Villa Kamperis</span>
+        <p class="footer-tag gr-text">Στάφυλος · Σκόπελος · Ελλάδα</p>
+        <p class="footer-tag en-text" style="display:none">Stafylos · Skopelos · Greece</p>
+        <p class="footer-tag fr-text" style="display:none">Stafylos · Skopelos · Grèce</p>
+      </div>
+      <nav class="footer-nav">
+        <a href="#about"   data-gr="Σχετικά"      data-en="About"     data-fr="À Propos">Σχετικά</a>
+        <a href="#gallery" data-gr="Φωτογραφίες"  data-en="Gallery"   data-fr="Galerie">Φωτογραφίες</a>
+        <a href="#spaces"  data-gr="Η Βίλα"       data-en="The Villa" data-fr="La Villa">Η Βίλα</a>
+        <a href="#island"  data-gr="Σκόπελος"     data-en="Skopelos"  data-fr="Skopelos">Σκόπελος</a>
+        <a href="#contact" data-gr="Επικοινωνία"  data-en="Contact"   data-fr="Contact">Επικοινωνία</a>
+      </nav>
+      <p class="footer-copy">&copy; 2025 Villa Kamperis · Στάφυλος, Σκόπελος, Ελλάδα</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
